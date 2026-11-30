@@ -1,11 +1,110 @@
 {
   "meta": {
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-11-30",
     "source": "PubMed + structured abstract extraction",
     "version": "2.2.0",
-    "article_count": 488
+    "article_count": 491
   },
   "articles": [
+    {
+      "id": "43106622",
+      "pmid": "43106622",
+      "doi": "10.1007/s00520-026-11514-z",
+      "date": "2026-11-28",
+      "title": "Salvage irinotecan-TACE preserves patient-reported functioning when disease control is achieved: health-related quality of life from the CIREL registry.",
+      "authors": "Zuhir Bodalal, Dirk Arnold, Roberto Iezzi, Aleksandar Gjoreski, Geert Maleux, Stavros Spiliopoulos, Fernando Gómez Muñoz, Thomas Helmberger",
+      "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+      "abstract": "To assess early health-related quality of life (HRQoL) changes after salvage transarterial chemoembolization with irinotecan (irinotecan-TACE) for colorectal liver metastases and determine whether disease control at first follow-up is associated with preservation of functioning. From the prospective multicenter CIREL registry (n = 152), 87 salvage-treated patients were identified; 46 had paired baseline and first follow-up EORTC QLQ-C30 assessments (median 38 days after the last TACE). Patients were stratified by RECIST v1.1 disease control status. Clinically meaningful deterioration was defined using ≥ 10-point (primary) and ≥ 15-point (sensitivity) thresholds, with Holm adjustment. Baseline-adjusted binomial generalized estimating equation models used center-cluster robust standard errors. Among 46 patients (33 with controlled disease, 13 without), the median decline in overall functioning was 5.67 points with disease control versus 14.00 points without. Clinically meaningful deterioration in emotional functioning occurred in 15.2% of patients with disease control versus 61.5% without disease control (Holm-adjusted p = 0.017), while deterioration in overall functioning occurred in 27.3% versus 53.8%, respectively (unadjusted p = 0.167; Holm-adjusted p = 0.352). Median appetite loss worsened only without disease control (Δ: 0.00 vs. +33.33; unadjusted p = 0.026). In baseline-adjusted models, disease control was associated with lower odds of meaningful deterioration in emotional functioning (OR = 0.057, 95% CI: 0.014-0.236) but not significantly in overall functioning (OR = 0.286, 95% CI: 0.077-1.070). Salvage irinotecan-TACE was associated with limited early HRQoL burden in disease-controlled patients. Disease control was associated with less frequent meaningful deterioration in emotional functioning at first follow-up. Structured early HRQoL assessment may support timely decisions about continuing or redirecting liver-directed therapy.",
+      "topics": [
+        "TACE"
+      ],
+      "retrieved_at": "2026-11-30T07:56:47+00:00",
+      "first_seen": "2026-11-30",
+      "score": 4,
+      "design": "Prospective study",
+      "sample_size": "152",
+      "population": "Clinically meaningful deterioration in emotional functioning occurred in 15.2% of patients with disease control versus 61.5% without disease control (Holm-adjusted p = 0.017), while deterioration in overall functioning occurred in 27.3% versus 53.8%, respectively (unadjusted p = 0.167;",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "To assess early health-related quality of life (HRQoL) changes after salvage transarterial chemoembolization with irinotecan (irinotecan-TACE) for colorectal liver metastases and determine whether disease control at first follow-up is associated with preservation of functioning. From the prospective multicenter CIREL registry (n = 152), 87 salvage-treated patients were identified; Clinically meaningful deterioration was defined using ≥ 10-point (primary) and ≥ 15-point (sensitivity) thresholds, with Holm adjustment.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 2,
+      "phd_relevance": "与介入/局部治疗相关，但与博士课题联系有限。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43107428",
+      "pmid": "43107428",
+      "doi": "10.2147/JHC.S640661",
+      "date": "2026-01-01",
+      "title": "Development and Validation of a Prognostic Nomogram for Overall Survival in Type 2 Diabetic HCC Patients Undergoing TACE.",
+      "authors": "Shuangxi Li, Lipeng Ding, Chaofeng Tang, Xingdong Wang, Wanjia Zhang, Wenjun Zhou, Zhuanmei Jin, Jianling Zhang",
+      "journal": "Journal of hepatocellular carcinoma",
+      "abstract": "Emerging evidence supports the prognostic value of lipid metabolism and body composition for hepatocellular carcinoma (HCC) patients receiving transcatheter arterial chemoembolization (TACE). This study developed and validated a novel nomogram to predict postoperative overall survival (OS) in type 2 diabetes mellitus (T2DM)-HCC patients after TACE. A total of 373 eligible patients were retrospectively enrolled and assigned to training, internal validation, and external validation cohorts. L3-level body composition parameters were measured using computed tomography (CT). Independent prognostic factors were screened by Cox regression to construct a nomogram, which was assessed using receiver operating characteristic (ROC) curves, calibration curves, decision curve analysis (DCA), and survival analysis, and compared with four existing prognostic models. Visceral fat area (VFA), alpha-fetoprotein (AFP), low-density lipoprotein cholesterol (LDL-C), skeletal muscle index (SMI), Barcelona Clinic Liver Cancer (BCLC) stage, and Child-Pugh grade were associated with OS in multivariate Cox regression. The nomogram exhibited promising predictive performance relative to most of the four existing prognostic models for 1-year OS, while showing comparable performance for 2-year OS; several pairwise comparisons did not reach statistical significance. The hepatocellular carcinoma-lipid metabolism indicators and body composition (HCC-LMI-BC) score demonstrated promising predictive performance for T2DM-HCC patients treated with TACE, particularly for short-term survival. Derived from retrospective data, the HCC-LMI-BC score requires independent and prospective external validation before consideration for routine clinical implementation.",
+      "topics": [
+        "TACE"
+      ],
+      "retrieved_at": "2026-11-30T07:56:47+00:00",
+      "first_seen": "2026-11-30",
+      "score": 4,
+      "design": "Prospective study",
+      "sample_size": "",
+      "population": "Emerging evidence supports the prognostic value of lipid metabolism and body composition for hepatocellular carcinoma (HCC) patients receiving transcatheter arterial chemoembolization (TACE).",
+      "intervention": "training, internal validation,",
+      "comparator": "external validation cohorts",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "The nomogram exhibited promising predictive performance relative to most of the four existing prognostic models for 1-year OS, while showing comparable performance for 2-year OS; This study developed and validated a novel nomogram to predict postoperative overall survival (OS) in type 2 diabetes mellitus (T2DM)-HCC patients after TACE.",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "Emerging evidence supports the prognostic value of lipid metabolism and body composition for hepatocellular carcinoma (HCC) patients receiving transcatheter arterial chemoembolization (TACE). This study developed and validated a novel nomogram to predict postoperative overall survival (OS) in type 2 diabetes mellitus (T2DM)-HCC patients after TACE. A total of 373 eligible patients were retrospectively enrolled and assigned to training, internal validation, and external validation cohorts.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 3,
+      "phd_relevance": "与 HCC 治疗相关，但未完整覆盖寡进展核心问题。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43107158",
+      "pmid": "43107158",
+      "doi": "10.1016/j.mtbio.2026.103871",
+      "date": "2026-12-01",
+      "title": "Spatiotemporally programmable oncolytic virus microspheres for TAE of HCC: Enhanced antitumor effect and immune remodeling.",
+      "authors": "Junjie Sun, Tianhao Ge, Shuai Hong, Ruixiang Wang, Yang Zha, Yanshu He, Zhengqing Lu, Ziyuan Liu",
+      "journal": "Materials today. Bio",
+      "abstract": "Hepatocellular carcinoma (HCC) remains a leading cause of cancer-related death, and while transarterial chemoembolization (TACE) is standard for unresectable disease, its efficacy is hampered by drug resistance and limited immune activation; oncolytic virotherapy, though promising, suffers from rapid clearance and poor tumor targeting. To overcome these challenges, we engineered spatiotemporally programmable oncolytic virus-loaded microspheres (OVs-MS) that integrate embolization, sustained oncolysis, and immune stimulation. The positively charged microspheres were fabricated by emulsion-crosslinking and loaded with virus via electrostatic adsorption, yielding uniform spheres with high loading, sustained release, and catheter-compatible mechanical strength. In vitro, OVs-MS significantly suppressed proliferation, migration, and invasion of Hep-3B and Huh7 cells. In an orthotopic rat HCC model, transarterial OVs-MS embolization effectively occluded tumor-feeding vessels, markedly reduced tumor metabolism and volume, and induced extensive necrosis without major organ toxicity. In a mouse syngeneic model, OVs-MS prolonged intratumoral virus retention for 14 days, strongly inhibited tumor growth, and promoted apoptosis. Proteomic and functional analyses revealed that the virus inhibits the PI3K-AKT pathway. Critically, mass cytometry and multiplex immunofluorescence demonstrated that OVs-MS reshape the immune microenvironment more potently than free virus, driving CD8+ Granzyme B+ effector T cell infiltration, M1 macrophage polarization, and reductions in Tregs and M2 macrophages, thereby converting an immunosuppressive milieu into an immune-active state. This spatiotemporally synergistic oncolytic virus microsphere system thus achieves potent antitumor efficacy through combined vascular occlusion, sustained virotherapy, and profound immune remodeling, offering a promising interventional-immunotherapeutic platform for unresectable HCC.",
+      "topics": [
+        "TACE"
+      ],
+      "retrieved_at": "2026-11-30T07:56:47+00:00",
+      "first_seen": "2026-11-30",
+      "score": 3,
+      "design": "Clinical study / unclear",
+      "sample_size": "",
+      "population": "Hepatocellular carcinoma (HCC) remains a leading cause of cancer-related death, and while transarterial chemoembolization (TACE) is standard for unresectable disease, its efficacy is hampered by drug resistance and limited immune activation;",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "In an orthotopic rat HCC model, transarterial OVs-MS embolization effectively occluded tumor-feeding vessels, markedly reduced tumor metabolism and volume, and induced extensive necrosis without major organ toxicity.",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "To overcome these challenges, we engineered spatiotemporally programmable oncolytic virus-loaded microspheres (OVs-MS) that integrate embolization, sustained oncolysis, and immune stimulation. The positively charged microspheres were fabricated by emulsion-crosslinking and loaded with virus via electrostatic adsorption, yielding uniform spheres with high loading, sustained release, and catheter-compatible mechanical strength. In an orthotopic rat HCC model, transarterial OVs-MS embolization effectively occluded tumor-feeding vessels, markedly reduced tumor metabolism and volume, and induced extensive necrosis without major organ toxicity.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 3,
+      "phd_relevance": "与 HCC 治疗相关，但未完整覆盖寡进展核心问题。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
     {
       "id": "43103965",
       "pmid": "43103965",
@@ -18,7 +117,7 @@
       "topics": [
         "TACE"
       ],
-      "retrieved_at": "2026-11-29T07:07:58+00:00",
+      "retrieved_at": "2026-11-30T07:56:47+00:00",
       "first_seen": "2026-11-29",
       "score": 4,
       "design": "Retrospective study",
@@ -51,7 +150,7 @@
       "topics": [
         "Y-90"
       ],
-      "retrieved_at": "2026-11-29T07:08:00+00:00",
+      "retrieved_at": "2026-11-30T07:56:48+00:00",
       "first_seen": "2026-11-29",
       "score": 4,
       "design": "Randomized controlled trial",
@@ -84,7 +183,7 @@
       "topics": [
         "Y-90"
       ],
-      "retrieved_at": "2026-11-29T07:08:00+00:00",
+      "retrieved_at": "2026-11-30T07:56:48+00:00",
       "first_seen": "2026-11-29",
       "score": 3,
       "design": "Systematic review",
@@ -117,7 +216,7 @@
       "topics": [
         "Y-90"
       ],
-      "retrieved_at": "2026-11-29T07:08:00+00:00",
+      "retrieved_at": "2026-11-30T07:56:48+00:00",
       "first_seen": "2026-11-29",
       "score": 3,
       "design": "Prospective study",
@@ -150,7 +249,7 @@
       "topics": [
         "Y-90"
       ],
-      "retrieved_at": "2026-11-29T07:08:00+00:00",
+      "retrieved_at": "2026-11-30T07:56:48+00:00",
       "first_seen": "2026-11-29",
       "score": 3,
       "design": "Prospective study",
@@ -183,7 +282,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-11-29T07:08:01+00:00",
+      "retrieved_at": "2026-11-30T07:56:49+00:00",
       "first_seen": "2026-11-29",
       "score": 3,
       "design": "Prospective study",
@@ -216,7 +315,7 @@
       "topics": [
         "Y-90"
       ],
-      "retrieved_at": "2026-11-29T07:08:00+00:00",
+      "retrieved_at": "2026-11-30T07:56:48+00:00",
       "first_seen": "2026-11-29",
       "score": 3,
       "design": "Prospective study",
@@ -249,7 +348,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-11-29T07:08:01+00:00",
+      "retrieved_at": "2026-11-30T07:56:49+00:00",
       "first_seen": "2026-11-29",
       "score": 3,
       "design": "Retrospective study",
