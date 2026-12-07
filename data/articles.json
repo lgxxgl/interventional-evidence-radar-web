@@ -1,11 +1,110 @@
 {
   "meta": {
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-07",
     "source": "PubMed + structured abstract extraction",
     "version": "2.2.0",
-    "article_count": 546
+    "article_count": 549
   },
   "articles": [
+    {
+      "id": "43144395",
+      "pmid": "43144395",
+      "doi": "10.2147/JHC.S653782",
+      "date": "2026-01-01",
+      "title": "Efficacy and Safety of Initial Transarterial Chemoembolization for Intermediate-to-Advanced Hepatocellular Carcinoma with Contained Hemorrhage: A Propensity Score-Adjusted Cohort Study.",
+      "authors": "Wei-Han Luo, Hui Li, Teng-Chao Zhou, Ting Zhu, Jun Luo, Jie Tan",
+      "journal": "Journal of hepatocellular carcinoma",
+      "abstract": "The clinical impact of contained hemorrhage in hepatocellular carcinoma (HCC)-intratumoral or subcapsular bleeding without peritoneal extravasation-in patients undergoing transarterial chemoembolization (TACE) remains poorly defined. This study evaluated the efficacy, safety, and survival outcomes of initial TACE in intermediate-to-advanced HCC with contained hemorrhage. Consecutive patients who received initial TACE, with or without systemic therapy, between June 2020 and August 2022 were retrospectively enrolled and categorized into contained hemorrhagic HCC (hHCC) and non-hemorrhagic HCC (nhHCC) groups. Propensity score matching (PSM) and inverse probability of treatment weighting (IPTW) balanced baseline covariates. Primary and secondary endpoints were progression-free survival (PFS) and overall survival (OS). Among 244 patients, 34 had hHCC (16 intratumoral, 18 subcapsular) and 210 had nhHCC. Across unadjusted, PSM-matched (32 pairs), and IPTW-adjusted cohorts, median PFS (8.6 vs 7.6 months, P = 0.749) and OS (19.3 vs 21.2 months, P = 0.477) did not differ significantly. Contained hemorrhage was not an independent predictor of PFS or OS on multivariable Cox regression. Objective response (67.6% vs 71.4%, P = 0.652) and curative downstaging rates (11.8% vs 13.3%, P = 0.802) were comparable. However, hHCC patients had higher rates of grade 3 pleural effusion/ascites (11.8% vs 2.9%, P = 0.015) and liver abscess (5.9% vs 0.5%, P = 0.008). Absence of systemic therapy independently predicted worse OS (adjusted HR = 1.529, P = 0.019). Contained hemorrhage does not independently compromise tumor response, downstaging, or survival after initial TACE, though subcapsular cases may carry elevated post-embolization complication risks.",
+      "topics": [
+        "TACE"
+      ],
+      "retrieved_at": "2026-12-07T07:50:05+00:00",
+      "first_seen": "2026-12-07",
+      "score": 4,
+      "design": "Retrospective study",
+      "sample_size": "",
+      "population": "The clinical impact of contained hemorrhage in hepatocellular carcinoma (HCC)-intratumoral or subcapsular bleeding without peritoneal extravasation-in patients undergoing transarterial chemoembolization (TACE) remains poorly defined.",
+      "intervention": "Consecutive patients who received initial TACE, with or without systemic therapy, between June 2020 and August 2022 were retrospectively enrolled and categorized into contained hemorrhagic HCC (hHCC) and non-hemorrhagic HCC (nhHCC) groups.",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "Across unadjusted, PSM-matched (32 pairs), and IPTW-adjusted cohorts, median PFS (8.6 vs 7.6 months, P = 0.749) and OS (19.3 vs 21.2 months, P = 0.477) did not differ significantly. Primary and secondary endpoints were progression-free survival (PFS) and overall survival (OS).",
+      "os": "Across unadjusted, PSM-matched (32 pairs), and IPTW-adjusted cohorts, median PFS (8.6 vs 7.6 months, P = 0.749) and OS (19.3 vs 21.2 months, P = 0.477) did not differ significantly. Absence of systemic therapy independently predicted worse OS (adjusted HR = 1.529, P = 0.019).",
+      "safety": "This study evaluated the efficacy, safety, and survival outcomes of initial TACE in intermediate-to-advanced HCC with contained hemorrhage. However, hHCC patients had higher rates of grade 3 pleural effusion/ascites (11.8% vs 2.9%, P = 0.015) and liver abscess (5.9% vs 0.5%, P = 0.008).",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "The clinical impact of contained hemorrhage in hepatocellular carcinoma (HCC)-intratumoral or subcapsular bleeding without peritoneal extravasation-in patients undergoing transarterial chemoembolization (TACE) remains poorly defined. This study evaluated the efficacy, safety, and survival outcomes of initial TACE in intermediate-to-advanced HCC with contained hemorrhage. Consecutive patients who received initial TACE, with or without systemic therapy, between June 2020 and August 2022 were retrospectively enrolled and categorized into contained hemorrhagic HCC (hHCC) and non-hemorrhagic HCC (nhHCC) groups.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 4,
+      "phd_relevance": "HCC 局部治疗 + 系统治疗联合证据，可作为寡进展研究的重要间接依据。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43143720",
+      "pmid": "43143720",
+      "doi": "10.21037/tgh-2026-0110",
+      "date": "2026-01-01",
+      "title": "Radiomics in hepatocellular carcinoma from diagnosis to personalized management: a narrative review.",
+      "authors": "Bingliang Chen, Tao Zhou, Xiaolei Chen, Chen Pan, Zhiming Yang, Jingcheng Hao, Gang Zhang",
+      "journal": "Translational gastroenterology and hepatology",
+      "abstract": "Hepatocellular carcinoma (HCC) is the most common primary liver malignancy, with rising incidence and poor prognosis. Conventional imaging provides mainly qualitative information, whereas radiomics enables the extraction of high-dimensional quantitative features from medical images and may provide additional information for non-invasive tumor characterization and clinical decision-making. This narrative review aims to summarize the current applications of artificial intelligence (AI)-driven radiomics in HCC, with a focus on diagnosis, pathological and molecular characterization, treatment response evaluation, prognosis prediction, and surgical risk stratification. A literature search was conducted in PubMed and Web of Science for studies published from January 2019 to December 2025. The search strategy combined controlled vocabulary and free-text terms related to \"radiomics\" and \"hepatocellular carcinoma\". Relevant English-language studies addressing the clinical or translational applications of radiomics in HCC were selected and narratively synthesized according to the scope of this review. Radiomics has demonstrated potential across multiple stages of HCC management. It can assist in the differential diagnosis of HCC and other focal liver lesions (FLLs) and may enable non-invasive prediction of pathological and molecular characteristics. In treatment evaluation, radiomic models have shown promise in predicting therapeutic response, particularly following transarterial chemoembolization (TACE). Radiomics may also improve risk stratification for postoperative recurrence and survival and has emerging potential for predicting post-hepatectomy liver failure. However, substantial methodological heterogeneity in image acquisition, segmentation, feature extraction, and model development limits reproducibility and clinical generalizability. Insufficient external validation and limited large-scale multicenter evidence remain important barriers to clinical translation. Radiomics has considerable potential to complement conventional imaging and support precision management of HCC from diagnosis to treatment and prognosis. Future research should prioritize standardized workflows, reproducible analytical frameworks, robust multicenter external validation, and integration with clinical, pathological, molecular, and multimodal data to facilitate the translation of radiomics into reliable and clinically actionable tools for personalized HCC management.",
+      "topics": [
+        "TACE"
+      ],
+      "retrieved_at": "2026-12-07T07:50:05+00:00",
+      "first_seen": "2026-12-07",
+      "score": 4,
+      "design": "Multicenter observational study",
+      "sample_size": "",
+      "population": "Hepatocellular carcinoma (HCC) is the most common primary liver malignancy, with rising incidence and poor prognosis.",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "Hepatocellular carcinoma (HCC) is the most common primary liver malignancy, with rising incidence and poor prognosis. This narrative review aims to summarize the current applications of artificial intelligence (AI)-driven radiomics in HCC, with a focus on diagnosis, pathological and molecular characterization, treatment response evaluation, prognosis prediction, and surgical risk stratification. Radiomics has demonstrated potential across multiple stages of HCC management.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 3,
+      "phd_relevance": "与 HCC 治疗相关，但未完整覆盖寡进展核心问题。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43144934",
+      "pmid": "43144934",
+      "doi": "10.1016/j.jfma.2026.11.042",
+      "date": "2026-12-07",
+      "title": "Reply to \"Infection risk after liver tumor ablation and implications for antibiotic prophylaxis\": Corrigendum on \"Hepatobiliary infections following hepatic tumor ablation in patients with prior biliary interventions: a propensity-matched analysis using the real-world global databank\" [J Formos Med Assoc https://doi.org/10.1016/j.jfma.2026.11.009].",
+      "authors": "Wei-Chun Cheng, Meng-Hsuan Lu, Chung-Yi Li, Pin-Nan Cheng",
+      "journal": "Journal of the Formosan Medical Association = Taiwan yi zhi",
+      "abstract": "",
+      "topics": [
+        "Ablation"
+      ],
+      "retrieved_at": "2026-12-07T07:50:07+00:00",
+      "first_seen": "2026-12-07",
+      "score": 3,
+      "design": "Clinical study / unclear",
+      "sample_size": "",
+      "population": "",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "PubMed 未提供摘要。",
+      "key_results": "",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 2,
+      "phd_relevance": "与介入/局部治疗相关，但与博士课题联系有限。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
     {
       "id": "43140840",
       "pmid": "43140840",
@@ -18,7 +117,7 @@
       "topics": [
         "Y-90"
       ],
-      "retrieved_at": "2026-12-06T07:15:55+00:00",
+      "retrieved_at": "2026-12-07T07:50:06+00:00",
       "first_seen": "2026-12-06",
       "score": 3,
       "design": "Retrospective study",
@@ -84,7 +183,7 @@
       "topics": [
         "TIPS"
       ],
-      "retrieved_at": "2026-12-06T07:15:52+00:00",
+      "retrieved_at": "2026-12-07T07:50:04+00:00",
       "first_seen": "2026-12-06",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -117,7 +216,7 @@
       "topics": [
         "TACE"
       ],
-      "retrieved_at": "2026-12-06T07:15:53+00:00",
+      "retrieved_at": "2026-12-07T07:50:05+00:00",
       "first_seen": "2026-12-06",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -152,7 +251,7 @@
         "HAIC",
         "TACE"
       ],
-      "retrieved_at": "2026-12-06T07:15:53+00:00",
+      "retrieved_at": "2026-12-07T07:50:05+00:00",
       "first_seen": "2026-12-06",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -185,7 +284,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-06T07:15:56+00:00",
+      "retrieved_at": "2026-12-07T07:50:07+00:00",
       "first_seen": "2026-12-06",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -218,7 +317,7 @@
       "topics": [
         "TACE"
       ],
-      "retrieved_at": "2026-12-06T07:15:53+00:00",
+      "retrieved_at": "2026-12-07T07:50:05+00:00",
       "first_seen": "2026-12-06",
       "score": 3,
       "design": "Retrospective study",
@@ -252,7 +351,7 @@
         "HAIC",
         "HCC systemic + local"
       ],
-      "retrieved_at": "2026-12-06T07:15:54+00:00",
+      "retrieved_at": "2026-12-07T07:50:05+00:00",
       "first_seen": "2026-12-06",
       "score": 3,
       "design": "Prospective study",
