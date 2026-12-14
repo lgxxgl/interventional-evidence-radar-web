@@ -1,11 +1,77 @@
 {
   "meta": {
-    "updated_at": "2026-12-13",
+    "updated_at": "2026-12-14",
     "source": "PubMed + structured abstract extraction",
     "version": "2.2.0",
-    "article_count": 600
+    "article_count": 602
   },
   "articles": [
+    {
+      "id": "43182394",
+      "pmid": "43182394",
+      "doi": "10.1016/j.omton.2026.201399",
+      "date": "2026-12-17",
+      "title": "Genome-wide CRISPR screening identified anti-mullerian hormone in suppressing ferroptosis to promote hepatocellular carcinoma.",
+      "authors": "Xiaohui Zhang, Zhirong Liu, Lingtong Ren, Zhao Wei, Dong Sun, Miao Huang, Yujia Fan, Haoran Du",
+      "journal": "Molecular therapy. Oncology",
+      "abstract": "Ferroptosis, a form of iron-dependent cell death, has emerged as a key tumor-suppressive mechanism in hepatocellular carcinoma (HCC). Although loss of the tumor suppressor p53 is known to modulate ferroptosis sensitivity, the downstream effectors linking p53 deficiency to ferroptosis evasion during hepatocarcinogenesis remain largely unknown. Here, using a genome-wide CRISPR-Cas9 loss-of-function screen in p53-knockout liver organoids, we identified anti-Müllerian hormone (AMH) as a previously uncharacterized suppressor of ferroptosis. Our data suggest that ablation of AMH sensitizes hepatic cells to erastin-induced ferroptosis via inactivation of the NRF2 antioxidant pathway. Mechanistically, AMH is upregulated during hepatocarcinogenesis and appears to engage a heterodimeric receptor complex comprising AMHR2 and BMPR1A/1B, leading to phosphorylation of SMAD1/5/9, which in turn is associated with increased expression of NRF2 and its downstream genes HMOX1 and NQO1. This AMH-AMHR2-BMPR1A/1B signaling axis may confer resistance to reactive oxygen species (ROS)-mediated ferroptosis. Clinically, AMH expression is significantly elevated in tumor tissue and serum, correlates with p53 status, and predicts sorafenib resistance in xenografts. Our findings uncover a non-canonical function of AMH in linking p53 loss to ferroptosis evasion and raise the possibility that targeting this endocrine-metabolic checkpoint may offer therapeutic benefits for a subset of HCC patients.",
+      "topics": [
+        "Ablation"
+      ],
+      "retrieved_at": "2026-12-14T13:51:26+00:00",
+      "first_seen": "2026-12-14",
+      "score": 3,
+      "design": "Clinical study / unclear",
+      "sample_size": "",
+      "population": "Ferroptosis, a form of iron-dependent cell death, has emerged as a key tumor-suppressive mechanism in hepatocellular carcinoma (HCC).",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "Ferroptosis, a form of iron-dependent cell death, has emerged as a key tumor-suppressive mechanism in hepatocellular carcinoma (HCC). Although loss of the tumor suppressor p53 is known to modulate ferroptosis sensitivity, the downstream effectors linking p53 deficiency to ferroptosis evasion during hepatocarcinogenesis remain largely unknown. Here, using a genome-wide CRISPR-Cas9 loss-of-function screen in p53-knockout liver organoids, we identified anti-Müllerian hormone (AMH) as a previously uncharacterized suppressor of ferroptosis.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 4,
+      "phd_relevance": "HCC 局部治疗 + 系统治疗联合证据，可作为寡进展研究的重要间接依据。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43182182",
+      "pmid": "43182182",
+      "doi": "10.1002/cnr2.70666",
+      "date": "2026-12-01",
+      "title": "Functional Evaluation of Hepatic Parenchyma With Dynamic Tests (Indocyanine Green and Hippurate Ratio) in Patients With HCC.",
+      "authors": "Luisa Petraccia, Francesco Marco Parodo, Enrica Ciarciaglini, Pierpaolo Giuseppe Merola, Michele Di Martino, Mario Fontana, Stefania Brozzetti, Andrea Morelli",
+      "journal": "Cancer reports (Hoboken, N.J.)",
+      "abstract": "The burden of liver cancer is heavy worldwide, still increasing in some countries. Our preliminary study aimed to assess hepatic functionality in patients with hepatocellular carcinoma (HCC) who were candidates for liver resection. We utilized dynamic liver function tests, specifically Indocyanine Green (ICG) Clearance and Hippurate Ratio (HR) with Paba test, to explore liver function before treatment and during follow-up. The tests were compared with each other and with routine liver function measures. The tests were conducted on 13 patients with HCC; six were tested before surgery and 6 months postoperatively, and one was tested before and 6 months after transarterial chemoembolization (TACE). HR was associated with the MELD score; survival, postoperative liver failure, and other prognostic outcomes were not formally analyzed (coefficient of determination R2 = 0.414 and significance p < 0.02). The findings support the potential usefulness of HR for liver function assessment and further evaluation as a less invasive complement to ICG. Formal agreement and clinical outcome studies are required before the tests can be considered interchangeable or used for prognostic purposes.",
+      "topics": [
+        "TACE"
+      ],
+      "retrieved_at": "2026-12-14T13:51:25+00:00",
+      "first_seen": "2026-12-14",
+      "score": 3,
+      "design": "Clinical study / unclear",
+      "sample_size": "",
+      "population": "Our preliminary study aimed to assess hepatic functionality in patients with hepatocellular carcinoma (HCC) who were candidates for liver resection.",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "We utilized dynamic liver function tests, specifically Indocyanine Green (ICG) Clearance and Hippurate Ratio (HR) with Paba test, to explore liver function before treatment and during follow-up. six were tested before surgery and 6 months postoperatively, and one was tested before and 6 months after transarterial chemoembolization (TACE). HR was associated with the MELD score;",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 3,
+      "phd_relevance": "与 HCC 治疗相关，但未完整覆盖寡进展核心问题。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
     {
       "id": "43178019",
       "pmid": "43178019",
@@ -19,7 +85,7 @@
         "HCC systemic + local",
         "TACE"
       ],
-      "retrieved_at": "2026-12-13T13:11:10+00:00",
+      "retrieved_at": "2026-12-14T13:51:25+00:00",
       "first_seen": "2026-12-13",
       "score": 5,
       "design": "Meta-analysis",
@@ -52,7 +118,7 @@
       "topics": [
         "HAIC"
       ],
-      "retrieved_at": "2026-12-13T13:11:11+00:00",
+      "retrieved_at": "2026-12-14T13:51:25+00:00",
       "first_seen": "2026-12-13",
       "score": 4,
       "design": "Prospective study",
@@ -85,7 +151,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-13T13:11:12+00:00",
+      "retrieved_at": "2026-12-14T13:51:26+00:00",
       "first_seen": "2026-12-13",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -118,7 +184,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-13T13:11:12+00:00",
+      "retrieved_at": "2026-12-14T13:51:26+00:00",
       "first_seen": "2026-12-13",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -151,7 +217,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-13T13:11:12+00:00",
+      "retrieved_at": "2026-12-14T13:51:26+00:00",
       "first_seen": "2026-12-13",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -250,7 +316,7 @@
       "topics": [
         "Y-90"
       ],
-      "retrieved_at": "2026-12-13T13:11:11+00:00",
+      "retrieved_at": "2026-12-14T13:51:26+00:00",
       "first_seen": "2026-12-12",
       "score": 4,
       "design": "Retrospective study",
@@ -316,7 +382,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-13T13:11:12+00:00",
+      "retrieved_at": "2026-12-14T13:51:26+00:00",
       "first_seen": "2026-12-12",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -382,7 +448,7 @@
       "topics": [
         "TIPS"
       ],
-      "retrieved_at": "2026-12-13T13:11:10+00:00",
+      "retrieved_at": "2026-12-14T13:51:24+00:00",
       "first_seen": "2026-12-12",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -415,7 +481,7 @@
       "topics": [
         "Y-90"
       ],
-      "retrieved_at": "2026-12-13T13:11:11+00:00",
+      "retrieved_at": "2026-12-14T13:51:26+00:00",
       "first_seen": "2026-12-12",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -448,7 +514,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-13T13:11:12+00:00",
+      "retrieved_at": "2026-12-14T13:51:26+00:00",
       "first_seen": "2026-12-12",
       "score": 3,
       "design": "Prospective study",
@@ -481,7 +547,7 @@
       "topics": [
         "TIPS"
       ],
-      "retrieved_at": "2026-12-13T13:11:10+00:00",
+      "retrieved_at": "2026-12-14T13:51:24+00:00",
       "first_seen": "2026-12-12",
       "score": 3,
       "design": "Retrospective study",
