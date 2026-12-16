@@ -1,11 +1,177 @@
 {
   "meta": {
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-16",
     "source": "PubMed + structured abstract extraction",
     "version": "2.2.0",
-    "article_count": 613
+    "article_count": 618
   },
   "articles": [
+    {
+      "id": "43194918",
+      "pmid": "43194918",
+      "doi": "10.3389/fmed.2026.2027076",
+      "date": "2026-01-01",
+      "title": "Immune changes after chemoembolization may guide immunotherapy in hepatocellular carcinoma.",
+      "authors": "Kun Tian, Dingming Li, Jiaqi Han",
+      "journal": "Frontiers in medicine",
+      "abstract": "Transarterial chemoembolization is often combined with immune checkpoint inhibitors for unresectable hepatocellular carcinoma. Recent phase III trials have improved several disease-control endpoints with TACE-based combinations, but overall survival remains immature or has not shown a significant benefit for some regimens. A separate phase IIIb study compared systemic therapy directly with TACE. These approaches assess different clinical questions. The procedure may promote early inflammation, while residual tumors can contain suppressive immune and vascular niches. These findings come from different cohorts and sampling compartments. They do not establish a continuous immune sequence or explain the survival results of randomized trials. We propose that the first week after chemoembolization is a candidate window for testing early immunotherapy against later initiation. This is a research hypothesis, not a recommended treatment schedule. Existing phase III trials have not directly compared this early window with later initiation. Prospective studies should track circulating and tumor immune changes, liver function, and subsequent treatment. They should also examine regulatory T cells, suppressive myeloid cells, and underlying liver disease. These data may help determine whether immune-informed treatment sequences improve durable outcomes.",
+      "topics": [
+        "HCC systemic + local",
+        "TACE"
+      ],
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
+      "first_seen": "2026-12-16",
+      "score": 5,
+      "design": "Randomized controlled trial",
+      "sample_size": "",
+      "population": "Transarterial chemoembolization is often combined with immune checkpoint inhibitors for unresectable hepatocellular carcinoma.",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "Recent phase III trials have improved several disease-control endpoints with TACE-based combinations, but overall survival remains immature or has not shown a significant benefit for some regimens.",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "Recent phase III trials have improved several disease-control endpoints with TACE-based combinations, but overall survival remains immature or has not shown a significant benefit for some regimens. We propose that the first week after chemoembolization is a candidate window for testing early immunotherapy against later initiation. Prospective studies should track circulating and tumor immune changes, liver function, and subsequent treatment.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 4,
+      "phd_relevance": "HCC 局部治疗 + 系统治疗联合证据，可作为寡进展研究的重要间接依据。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43193812",
+      "pmid": "43193812",
+      "doi": "10.1007/s11604-026-02142-y",
+      "date": "2026-12-16",
+      "title": "A propensity score-matched comparison of particle therapy and transarterial chemoembolization for hepatocellular carcinoma: a retrospective two-center study.",
+      "authors": "Tomoharu Yamanaka, Eisuke Ueshima, Kazuki Terashima, Daiki Takahashi, Yoshiro Matsuo, Yasue Niwa, Yusuke Demizu, Sunao Tokumaru",
+      "journal": "Japanese journal of radiology",
+      "abstract": "To compare overall survival (OS) and progression-free survival (PFS) between particle therapy (PT) and transarterial chemoembolization (TACE) as initial treatment options for treatment-naïve hepatocellular carcinoma (HCC). This retrospective two-center study included 377 patients with treatment-naive HCC treated with PT (n = 242) or transarterial therapy (n = 135), including five who initially underwent bland embolization. One-to-one propensity score matching yielded 67 patients per group. OS and PFS were the primary endpoints. Exploratory local progression-free survival (LPFS) and separate sensitivity analyses for Barcelona Clinic Liver Cancer (BCLC) stage, des-gamma-carboxy prothrombin (DCP), and initial bland embolization were performed. After PT, local progression required in-field regrowth or a new enhancing nodule in the irradiated volume. After TACE, it required a new or enlarging focus of arterially enhancing tumor within or at the margin of a treated lesion. Median OS was 64.8 months after PT and 70.4 months after TACE (log-rank p = 0.562). Median PFS was 31.3 and 21.4 months, respectively (log-rank p = 0.027; HR, 0.63; 95% CI, 0.42-0.95). Median exploratory LPFS was 54.8 and 28.1 months (pair-cluster robust HR, 0.38; 95% CI, 0.26-0.56). Separate BCLC adjustment and bland TAE exclusion retained the PFS and LPFS associations. The PFS CI included 1 in three additional models (HRs, 0.673-0.724). PT was associated with longer PFS in the primary analysis and longer exploratory LPFS, without a detected OS difference. Differences in how local progression was recognized may have contributed to the shorter PFS and LPFS observed after TACE. Prospective confirmation with standardized imaging is needed.",
+      "topics": [
+        "TACE"
+      ],
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
+      "first_seen": "2026-12-16",
+      "score": 4,
+      "design": "Prospective study",
+      "sample_size": "242",
+      "population": "To compare overall survival (OS) and progression-free survival (PFS) between particle therapy (PT) and transarterial chemoembolization (TACE) as initial treatment options for treatment-naïve hepatocellular carcinoma (HCC).",
+      "intervention": "This retrospective two-center study included 377 patients with treatment-naive HCC treated with PT (n = 242) or transarterial therapy (n = 135), including five who initially underwent bland embolization.",
+      "comparator": "",
+      "primary_endpoint": "OS and PFS were the primary endpoints.",
+      "pfs": "Median PFS was 31.3 and 21.4 months, respectively (log-rank p = 0.027; Exploratory local progression-free survival (LPFS) and separate sensitivity analyses for Barcelona Clinic Liver Cancer (BCLC) stage, des-gamma-carboxy prothrombin (DCP), and initial bland embolization were performed.",
+      "os": "Median OS was 64.8 months after PT and 70.4 months after TACE (log-rank p = 0.562). To compare overall survival (OS) and progression-free survival (PFS) between particle therapy (PT) and transarterial chemoembolization (TACE) as initial treatment options for treatment-naïve hepatocellular carcinoma (HCC).",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "To compare overall survival (OS) and progression-free survival (PFS) between particle therapy (PT) and transarterial chemoembolization (TACE) as initial treatment options for treatment-naïve hepatocellular carcinoma (HCC). This retrospective two-center study included 377 patients with treatment-naive HCC treated with PT (n = 242) or transarterial therapy (n = 135), including five who initially underwent bland embolization. OS and PFS were the primary endpoints.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 3,
+      "phd_relevance": "与 HCC 治疗相关，但未完整覆盖寡进展核心问题。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43191451",
+      "pmid": "43191451",
+      "doi": "10.1002/ccd.71074",
+      "date": "2026-12-15",
+      "title": "Prognostic Significance of Early Recurrence Following Radiofrequency Catheter Ablation for Atrial Fibrillation.",
+      "authors": "Tingting Liu, Tao Chen, Yanping Geng, Guona Zheng, Yanqing Wang",
+      "journal": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+      "abstract": "Atrial tachyarrhythmia recurrence is frequently observed following radiofrequency catheter ablation (RFCA) for atrial fibrillation (AF). Evidence suggests that early recurrence, defined as recurrence occurring within 90 days post-ablation, may serve as a predictor of subsequent late recurrence. This study enrolled patients with atrial fibrillation (AF) undergoing radiofrequency catheter ablation for the first time, aiming to investigate the association between early atrial fibrillation recurrence (ERAF) occurring within 90 days after the procedure and late recurrence beyond the 90-day blanking period, and to preliminarily evaluate its predictive value for late recurrence and the possible time threshold, so as to provide a reference for the intensity and focus of postoperative follow-up monitoring. A total of 134 consecutive patients who underwent their first radiofrequency catheter ablation for AF between January 2018 and July 2024 were retrospectively evaluated, with a follow-up period of 12 months. The mean age was 65 years, and 64.1% were male. Early recurrence of AF (ERAF) occurred in 32 participants (24%). Univariate Cox proportional hazards analysis identified significant associations between AF recurrence and several variables, including age, left atrial diameter, CHA2DS2-VASc score (congestive heart failure (+1), hypertension (+1), age ≥ 75 (+2), diabetes mellitus (+1), stroke (+2), vascular disease (+1), age 65-74 (+1), and female sex (+1)), HAS-BLED score [hypertension (+1), abnormal renal/liver function (+1/+2), stroke (+1), bleeding history or predisposition (+1), labile international normalized ratio (+1), age > 65 years (+1), and concomitant use of drugs/alcohol (+1/+2)], hypertension, and ERAF. Multivariate Cox analysis identified left atrial diameter [hazard ratio (HR) 1.28, 95% confidence interval (CI) 1.15-1.43; p < 0.001], age [HR 1.11, 95% CI 1.04-1.18; p = 0.002], and ERAF [HR 2.89, 95% CI 1.27-6.56; p = 0.01] as independent predictors of AF recurrence. Receiver operating characteristic (ROC) curve analysis demonstrated that an ERAF timing of 36 days served as a critical threshold for predicting late recurrence, above which the risk of late recurrence was higher, with an area under the curve (AUC) of 0.738, sensitivity of 94%, and specificity of 68.7%. In patients undergoing initial RFCA for AF, early recurrence within 90 days was independently associated with an increased risk of late AF recurrence. ROC analysis identified 36 days as the optimal cutoff for predicting subsequent recurrence, underscoring the prognostic relevance of early post-procedural arrhythmia monitoring.",
+      "topics": [
+        "Ablation"
+      ],
+      "retrieved_at": "2026-12-16T11:40:12+00:00",
+      "first_seen": "2026-12-16",
+      "score": 4,
+      "design": "Retrospective study",
+      "sample_size": "",
+      "population": "This study enrolled patients with atrial fibrillation (AF) undergoing radiofrequency catheter ablation for the first time, aiming to investigate the association between early atrial fibrillation recurrence (ERAF) occurring within 90 days after the procedure and late recurrence beyond the 90-day blanking period, and to preliminarily evaluate its predictive value for late recurrence and the possible time threshold, so as to provide a reference for the intensity and focus of postoperative follow-up monitoring.",
+      "intervention": "A total of 134 consecutive patients who underwent their first radiofrequency catheter ablation for AF between January 2018 and July 2024 were retrospectively evaluated, with a follow-up period of 12 months.",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "Evidence suggests that early recurrence, defined as recurrence occurring within 90 days post-ablation, may serve as a predictor of subsequent late recurrence. This study enrolled patients with atrial fibrillation (AF) undergoing radiofrequency catheter ablation for the first time, aiming to investigate the association between early atrial fibrillation recurrence (ERAF) occurring within 90 days after the procedure and late recurrence beyond the 90-day blanking period, and to preliminarily evaluate its predictive value for late recurrence and the possible time threshold, so as to provide a reference for the intensity and focus of postoperative follow-up monitoring. A total of 134 consecutive patients who underwent their first radiofrequency catheter ablation for AF between January 2018 and July 2024 were retrospectively evaluated, with a follow-up period of 12 months.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 2,
+      "phd_relevance": "与介入/局部治疗相关，但与博士课题联系有限。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43192250",
+      "pmid": "43192250",
+      "doi": "10.1016/j.neurot.2026.e01136",
+      "date": "2026-12-15",
+      "title": "PPARα agonist WY14643 enhances ADAM10-associated non-amyloidogenic APP processing and improves neuronal and cortical network function in female 5xFAD mice.",
+      "authors": "Yang Zou, Guangmei Zou, Yang Li, Yanni Lin, Yifu Guan, Bowei Liang, Peng Liang",
+      "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
+      "abstract": "Amyloid-β (Aβ) accumulation is a central pathological feature of Alzheimer's disease (AD), yet the extent to which reducing Aβ burden can ameliorate neuronal and large-scale cortical network dysfunction remains unclear. ADAM10, the principal α-secretase responsible for non-amyloidogenic amyloid precursor protein (APP) processing, represents a potential target for modulating Aβ production. Here, we investigated the effects of the peroxisome proliferator-activated receptor-α (PPARα) agonist WY14643 on APP processing, neuronal activity, cortical network dynamics, and recognition memory in female 5xFAD mice. WY14643 increased brain ADAM10 protein levels and enzymatic activity, together with soluble APPα (sAPPα) levels, whereas ADAM17/TACE-associated activity was not significantly altered. WY14643 administration was also associated with reduced cerebral amyloid burden and soluble Aβ40/42 levels, attenuated neuronal hyperactivity, improved long-range cortical slow-wave synchronization, and better recognition-memory performance. Co-administration of the ADAM10-preferential inhibitor GI254023X attenuated the biochemical and neural functional effects of WY14643, supporting a contribution of ADAM10 activity. Acute soluble Aβ42 re-exposure rapidly reinstated neuronal hyperactivity and cortical desynchronization, whereas acute recombinant sAPPα application did not significantly alter the functional parameters examined. Exploratory mediation analyses identified significant indirect associations between soluble Aβ42 burden and recognition memory through neuronal hyperactivity and cortical slow-wave coherence in unadjusted models; however, neither indirect effect remained statistically significant after adjustment for experimental group (vehicle versus early WY14643 intervention). Collectively, these findings support an association between enhanced ADAM10-associated non-amyloidogenic APP processing and improved neuronal, cortical network, and recognition-memory outcomes. This study evaluated an early protective intervention exclusively in female 5xFAD mice; whether similar protective or therapeutic effects can be achieved in male mice remains to be determined.",
+      "topics": [
+        "TACE"
+      ],
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
+      "first_seen": "2026-12-16",
+      "score": 3,
+      "design": "Clinical study / unclear",
+      "sample_size": "",
+      "population": "",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "WY14643 administration was also associated with reduced cerebral amyloid burden and soluble Aβ40/42 levels, attenuated neuronal hyperactivity, improved long-range cortical slow-wave synchronization, and better recognition-memory performance. Acute soluble Aβ42 re-exposure rapidly reinstated neuronal hyperactivity and cortical desynchronization, whereas acute recombinant sAPPα application did not significantly alter the functional parameters examined. Exploratory mediation analyses identified significant indirect associations between soluble Aβ42 burden and recognition memory through neuronal hyperactivity and cortical slow-wave coherence in unadjusted models;",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 2,
+      "phd_relevance": "与介入/局部治疗相关，但与博士课题联系有限。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43194862",
+      "pmid": "43194862",
+      "doi": "10.3389/fonc.2026.2033170",
+      "date": "2026-01-01",
+      "title": "Case Report: Repeated transarterial embolization and chemoembolization integrated with systemic therapy for life-threatening hemorrhage from a giant fungating locally advanced breast cancer - a five-year follow-up.",
+      "authors": "Guangsheng Liao, Jin Ma, Yong Xiao, Xiaoyu Zhang, Cong Peng, Hua Yang, Yuhong Wang",
+      "journal": "Frontiers in oncology",
+      "abstract": "Locally advanced breast cancer (LABC) with fungating ulceration produces a malignant wound whose dominant symptoms - malodor, exudate, pain and recurrent hemorrhage - drive social isolation and make symptom relief, rather than survival, the therapeutic endpoint. Transarterial embolization (TAE) controls bleeding immediately, yet published experience is largely confined to single emergency procedures with short follow-up, and the long-term interplay between repeated locoregional devascularization and modern systemic therapy remains undefined. A 49-year-old woman with luminal A-type left breast carcinoma (cT4N1M0 at presentation, later upstaged to cT4N1M1) presented in January 2021 with a 14.1 × 6.3 cm fungating exophytic chest wall mass, sanguinopurulent discharge and foul odor. In February 2021 she developed massive hemorrhage with hemorrhagic shock (blood pressure 96/64 mmHg; hemoglobin 82 g/L), and emergency superselective embolization achieved near-complete devascularization. Three scheduled DEB-TACE sessions followed (May 2021, April and December 2023) using epirubicin-loaded drug-eluting microspheres with intra-arterial lobaplatin, performed for imaging-documented revascularization or low-grade recurrent bleeding - and, in 2023, for cytoreduction after progression on prior systemic therapy - rather than for exsanguination. Systemic therapy comprised sequential capecitabine, letrozole, and then fulvestrant plus abemaciclib. Over five years the primary lesion regressed from 14.1 × 6.3 cm to 2.2 × 3.1 cm with progressive wound healing and no further life-threatening hemorrhage, despite the emergence of bone, lung, adrenal and brain metastases. Repeated transarterial embolization and chemoembolization, integrated with sequenced systemic therapy and anticipatory angiographic re-mapping, can provide durable local palliation for hemorrhage from fungating LABC. Local hemostatic control can be decoupled from systemic disease progression: re-intervention is an expected consequence of multifocal tumor vascular anatomy rather than treatment failure, and the indication for repeat embolization should be anchored to bleeding severity and wound trajectory rather than to metastatic burden.",
+      "topics": [
+        "TACE"
+      ],
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
+      "first_seen": "2026-12-16",
+      "score": 3,
+      "design": "Clinical study / unclear",
+      "sample_size": "",
+      "population": "",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "Locally advanced breast cancer (LABC) with fungating ulceration produces a malignant wound whose dominant symptoms - malodor, exudate, pain and recurrent hemorrhage - drive social isolation and make symptom relief, rather than survival, the therapeutic endpoint. In February 2021 she developed massive hemorrhage with hemorrhagic shock (blood pressure 96/64 mmHg; Three scheduled DEB-TACE sessions followed (May 2021, April and December 2023) using epirubicin-loaded drug-eluting microspheres with intra-arterial lobaplatin, performed for imaging-documented revascularization or low-grade recurrent bleeding - and, in 2023, for cytoreduction after progression on prior systemic therapy - rather than for exsanguination.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 2,
+      "phd_relevance": "与介入/局部治疗相关，但与博士课题联系有限。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
     {
       "id": "43186969",
       "pmid": "43186969",
@@ -20,7 +186,7 @@
         "HCC systemic + local",
         "TACE"
       ],
-      "retrieved_at": "2026-12-15T19:25:01+00:00",
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
       "first_seen": "2026-12-15",
       "score": 4,
       "design": "Multicenter observational study",
@@ -53,7 +219,7 @@
       "topics": [
         "TACE"
       ],
-      "retrieved_at": "2026-12-15T19:25:01+00:00",
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
       "first_seen": "2026-12-15",
       "score": 4,
       "design": "Retrospective study",
@@ -86,7 +252,7 @@
       "topics": [
         "HAIC"
       ],
-      "retrieved_at": "2026-12-15T19:25:02+00:00",
+      "retrieved_at": "2026-12-16T11:40:11+00:00",
       "first_seen": "2026-12-15",
       "score": 4,
       "design": "Randomized controlled trial",
@@ -121,7 +287,7 @@
         "HCC systemic + local",
         "TACE"
       ],
-      "retrieved_at": "2026-12-15T19:25:01+00:00",
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
       "first_seen": "2026-12-15",
       "score": 4,
       "design": "Prospective study",
@@ -154,7 +320,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-15T19:25:04+00:00",
+      "retrieved_at": "2026-12-16T11:40:12+00:00",
       "first_seen": "2026-12-15",
       "score": 4,
       "design": "Systematic review",
@@ -187,7 +353,7 @@
       "topics": [
         "TIPS"
       ],
-      "retrieved_at": "2026-12-15T19:25:01+00:00",
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
       "first_seen": "2026-12-15",
       "score": 3,
       "design": "Randomized controlled trial",
@@ -221,7 +387,7 @@
         "Ablation",
         "HCC systemic + local"
       ],
-      "retrieved_at": "2026-12-15T19:25:04+00:00",
+      "retrieved_at": "2026-12-16T11:40:12+00:00",
       "first_seen": "2026-12-15",
       "score": 3,
       "design": "Cohort study",
@@ -254,7 +420,7 @@
       "topics": [
         "TACE"
       ],
-      "retrieved_at": "2026-12-15T19:25:01+00:00",
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
       "first_seen": "2026-12-15",
       "score": 3,
       "design": "Prospective study",
@@ -288,7 +454,7 @@
         "TACE",
         "Y-90"
       ],
-      "retrieved_at": "2026-12-15T19:25:01+00:00",
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
       "first_seen": "2026-12-15",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -321,7 +487,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-15T19:25:04+00:00",
+      "retrieved_at": "2026-12-16T11:40:12+00:00",
       "first_seen": "2026-12-15",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -354,7 +520,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-15T19:25:04+00:00",
+      "retrieved_at": "2026-12-16T11:40:12+00:00",
       "first_seen": "2026-12-15",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -387,7 +553,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-15T19:25:04+00:00",
+      "retrieved_at": "2026-12-16T11:40:12+00:00",
       "first_seen": "2026-12-14",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -420,7 +586,7 @@
       "topics": [
         "TACE"
       ],
-      "retrieved_at": "2026-12-15T19:25:01+00:00",
+      "retrieved_at": "2026-12-16T11:40:10+00:00",
       "first_seen": "2026-12-14",
       "score": 3,
       "design": "Clinical study / unclear",
