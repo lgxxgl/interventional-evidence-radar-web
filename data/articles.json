@@ -1,11 +1,144 @@
 {
   "meta": {
-    "updated_at": "2026-12-16",
+    "updated_at": "2026-12-17",
     "source": "PubMed + structured abstract extraction",
     "version": "2.2.0",
-    "article_count": 618
+    "article_count": 622
   },
   "articles": [
+    {
+      "id": "43195319",
+      "pmid": "43195319",
+      "doi": "10.2147/OTT.S667069",
+      "date": "2026-01-01",
+      "title": "Stereotactic Body Radiotherapy versus Conventional Fractionated Radiotherapy Combined with Anti-PD-1/PD-L1 Inhibitors in Advanced Hepatocellular Carcinoma: A Single-Center Retrospective Cohort Study.",
+      "authors": "Junhui Wang, Huijuan He",
+      "journal": "OncoTargets and therapy",
+      "abstract": "The optimal radiotherapy fractionation strategy for advanced hepatocellular carcinoma (HCC) combined with anti-PD-1/PD-L1 immunotherapy remains undefined. This study compared the efficacy and safety of stereotactic body radiotherapy (SBRT) vs conventional fractionated radiotherapy (CFRT) plus anti-PD-1/PD-L1 in a real-world setting. In this single-center retrospective cohort study, 44 patients with advanced HCC (BCLC stage C) receiving anti-PD-1/PD-L1 combined with SBRT (n=22) or CFRT (n=22) between January 2021 and December 2024 were analyzed. Primary endpoints were progression-free survival (PFS) and overall survival (OS). With a median follow-up of 24.0 months, SBRT demonstrated significantly superior survival vs CFRT: median PFS 10.8 months (95% CI: 9.2-16.8) vs 3.0 months (2.0-5.1), p<0.001; median OS 22.4 months (16.0-36.4) vs 8.6 months (4.2-12.2), p<0.001. Objective response rate was 68.2% vs 45.5% (p=0.13). Multivariate analysis confirmed SBRT as an independent predictor of prolonged PFS (HR=0.254, 95% CI: 0.126-0.511, p<0.001) and OS (HR=0.259, 95% CI: 0.108-0.619, p=0.002). Baseline imbalances (larger tumors, more portal vein thrombus, worse ECOG in CFRT) reflected non-randomized allocation; observed associations are observational with residual confounding. No grade 3-4 adverse events were documented, but safety data were collected retrospectively and may be under-ascertained. In this real-world analysis, SBRT combined with anti-PD-1/PD-L1 was associated with improved survival vs CFRT in advanced HCC, with no grade 3-4 adverse events. Given the retrospective design and baseline imbalances, these hypothesis-generating findings require confirmation in prospective, multicenter, ideally randomized studies.",
+      "topics": [
+        "HCC systemic + local"
+      ],
+      "retrieved_at": "2026-12-17T05:38:43+00:00",
+      "first_seen": "2026-12-17",
+      "score": 5,
+      "design": "Randomized controlled trial",
+      "sample_size": "22",
+      "population": "The optimal radiotherapy fractionation strategy for advanced hepatocellular carcinoma (HCC) combined with anti-PD-1/PD-L1 immunotherapy remains undefined.",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "Primary endpoints were progression-free survival (PFS) and overall survival (OS).",
+      "pfs": "With a median follow-up of 24.0 months, SBRT demonstrated significantly superior survival vs CFRT: median PFS 10.8 months (95% CI: 9.2-16.8) vs 3.0 months (2.0-5.1), p<0.001; Multivariate analysis confirmed SBRT as an independent predictor of prolonged PFS (HR=0.254, 95% CI: 0.126-0.511, p<0.001) and OS (HR=0.259, 95% CI: 0.108-0.619, p=0.002).",
+      "os": "median OS 22.4 months (16.0-36.4) vs 8.6 months (4.2-12.2), p<0.001. Multivariate analysis confirmed SBRT as an independent predictor of prolonged PFS (HR=0.254, 95% CI: 0.126-0.511, p<0.001) and OS (HR=0.259, 95% CI: 0.108-0.619, p=0.002).",
+      "safety": "This study compared the efficacy and safety of stereotactic body radiotherapy (SBRT) vs conventional fractionated radiotherapy (CFRT) plus anti-PD-1/PD-L1 in a real-world setting. No grade 3-4 adverse events were documented, but safety data were collected retrospectively and may be under-ascertained. In this real-world analysis, SBRT combined with anti-PD-1/PD-L1 was associated with improved survival vs CFRT in advanced HCC, with no grade 3-4 adverse events.",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "In this single-center retrospective cohort study, 44 patients with advanced HCC (BCLC stage C) receiving anti-PD-1/PD-L1 combined with SBRT (n=22) or CFRT (n=22) between January 2021 and December 2024 were analyzed. Primary endpoints were progression-free survival (PFS) and overall survival (OS). With a median follow-up of 24.0 months, SBRT demonstrated significantly superior survival vs CFRT: median PFS 10.8 months (95% CI: 9.2-16.8) vs 3.0 months (2.0-5.1), p<0.001;",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 4,
+      "phd_relevance": "HCC 局部治疗 + 系统治疗联合证据，可作为寡进展研究的重要间接依据。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43197110",
+      "pmid": "43197110",
+      "doi": "10.1245/s10434-026-21082-5",
+      "date": "2026-12-16",
+      "title": "Laparoscopic Right Hemihepatectomy After Conversion Therapy for Initially Unresectable Hepatocellular Carcinoma: 3D Morphometric Volumetry and Precise Surgical Planning (with Video).",
+      "authors": "Zhenyang Wen, Jianxi Lin, Haisu Tao, Jian Yang",
+      "journal": "Annals of surgical oncology",
+      "abstract": "Conversion therapy offers selected patients with initially unresectable hepatocellular carcinoma (uHCC) an opportunity for curative resection.1 However, post-treatment perivascular inflammation and anatomical remodeling make subsequent laparoscopic right hemihepatectomy (L-RHH) technically demanding.2,3 This study demonstrates integration of three-dimensional (3D) reconstruction and indocyanine green fluorescence imaging (ICG-FI) for morphometric monitoring and operative navigation.4,5 PATIENTS AND METHODS: A 61-year-old male individual with locally advanced uHCC received three cycles of camrelizumab and apatinib combined with transarterial chemoembolization and hepatic arterial infusion chemotherapy (FOLFOX4).6 Preoperative 3D volumetry demonstrated a 50.9% tumor volume reduction alongside compensatory left liver remnant hypertrophy reaching 51.0%, driven by arterial embolization-induced flow redistribution. A 3D vascular assessment identified a short main right portal vein trunk (0.9 cm). During laparoscopy, severe fibrous thickening of the Glissonean sheath obscured the demarcation line under standard clamping; simultaneous occlusion of the right Glissonean pedicle and right anterior Glissonean pedicle yielded a distinct ischemic boundary. Given the truncated trunk, the right anterior and posterior Glissonean pedicles were transected separately rather than across the main trunk, preventing tenting injury of the left Glissonean pedicle.7 Parenchymal transection matched the virtual resection plane, while ICG-FI verified left biliary tree integrity. The operation lasted 180 min, with estimated blood loss of 100 mL. The postoperative course was uneventful, and the patient was discharged on day 7 without recurrence during follow-up. Quantitative 3D volumetry precisely captures tumor shrinkage and hemodynamic-driven remnant hypertrophy for surgical timing, while 3D vascular mapping, separate pedicle transection, and ICG-FI facilitate safe L-RHH in complex postconversion settings.",
+      "topics": [
+        "HAIC",
+        "TACE"
+      ],
+      "retrieved_at": "2026-12-17T05:38:40+00:00",
+      "first_seen": "2026-12-17",
+      "score": 3,
+      "design": "Clinical study / unclear",
+      "sample_size": "",
+      "population": "Conversion therapy offers selected patients with initially unresectable hepatocellular carcinoma (uHCC) an opportunity for curative resection.1 However, post-treatment perivascular inflammation and anatomical remodeling make subsequent laparoscopic right hemihepatectomy (L-RHH) technically demanding.2,3 This study demonstrates integration of three-dimensional (3D) reconstruction and indocyanine green fluorescence imaging (ICG-FI) for morphometric monitoring and operative navigation.4,5 PATIENTS AND METHODS: A 61-year-old male individual with locally advanced uHCC received three cycles of camrelizumab and apatinib combined with transarterial chemoembolization and hepatic arterial infusion chemotherapy (FOLFOX4).6 Preoperative 3D volumetry demonstrated a 50.9% tumor volume reduction alongside compensatory left liver remnant hypertrophy reaching 51.0%, driven by arterial embolization-induced flow redistribution.",
+      "intervention": "Conversion therapy offers selected patients with initially unresectable hepatocellular carcinoma (uHCC) an opportunity for curative resection.1 However, post-treatment perivascular inflammation and anatomical remodeling make subsequent laparoscopic right hemihepatectomy (L-RHH) technically demanding.2,3 This study demonstrates integration of three-dimensional (3D) reconstruction and indocyanine green fluorescence imaging (ICG-FI) for morphometric monitoring and operative navigation.4,5 PATIENTS AND METHODS: A 61-year-old male individual with locally advanced uHCC received three cycles of camrelizumab and apatinib combined with transarterial chemoembolization and hepatic arterial infusion chemotherapy (FOLFOX4).6 Preoperative 3D volumetry demonstrated a 50.9% tumor volume reduction alongside compensatory left liver remnant hypertrophy reaching 51.0%, driven by arterial embolization-induced flow redistribution.",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "Conversion therapy offers selected patients with initially unresectable hepatocellular carcinoma (uHCC) an opportunity for curative resection.1 However, post-treatment perivascular inflammation and anatomical remodeling make subsequent laparoscopic right hemihepatectomy (L-RHH) technically demanding.2,3 This study demonstrates integration of three-dimensional (3D) reconstruction and indocyanine green fluorescence imaging (ICG-FI) for morphometric monitoring and operative navigation.4,5 PATIENTS AND METHODS: A 61-year-old male individual with locally advanced uHCC received three cycles of camrelizumab and apatinib combined with transarterial chemoembolization and hepatic arterial infusion chemotherapy (FOLFOX4).6 Preoperative 3D volumetry demonstrated a 50.9% tumor volume reduction alongside compensatory left liver remnant hypertrophy reaching 51.0%, driven by arterial embolization-induced flow redistribution. During laparoscopy, severe fibrous thickening of the Glissonean sheath obscured the demarcation line under standard clamping; Given the truncated trunk, the right anterior and posterior Glissonean pedicles were transected separately rather than across the main trunk, preventing tenting injury of the left Glissonean pedicle.7 Parenchymal transection matched the virtual resection plane, while ICG-FI verified left biliary tree integrity.",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 3,
+      "phd_relevance": "与 HCC 治疗相关，但未完整覆盖寡进展核心问题。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43196737",
+      "pmid": "43196737",
+      "doi": "10.1093/genetics/iyag366",
+      "date": "2026-12-16",
+      "title": "Delineating cellular niches and pancreatic β-cell maturation by expanded knock-in targeting in zebrafish.",
+      "authors": "Jiarui Mi, Yan Wang, Agnese Kocere, Qianqian Ma, Lipeng Ren, Olov Andersson",
+      "journal": "Genetics",
+      "abstract": "Zebrafish have significant plasticity and regenerative capacity of insulin-producing β-cells, and to fully explore these features precise gene-editing approaches are needed. Here, we modified our knock-in strategy to generate zebrafish lines, with dual cell labelling and lineage tracing functions, targeting the hand2 and nkx6.2 loci. We found that hand2 is a pan-fibroblast marker labeling heterogeneous cell populations in the liver and pancreas. Specifically, in the pancreas the fibroblasts form an important niche factor lining the intercalated and intralobular ducts, but are largely absent from the fine ductules. In endocrine cells of the pancreatic islet, we found that nkx6.2 labels the functional proportion of β-cells, and that the knock-in line can be used for instant visualization of β-cell maturity. Following β-cell ablation the regeneration of insulin-producing cells appears in different cellular states, of which only one appears as mature nkx6.2+ β-cells. These knock-in lines yield native expression as the dsDNA donors are inserted in frame with the endogenous gene product, and even though the genetic lines may display a phenotype as homozygous they may faithfully be used for cellular labelling and lineage tracing as heterozygous. In summary, our expanded 3' end knock-in method is widely applicable to various tissues and models, and the generated zebrafish lines are powerful tools for delineating the pancreatic ductal cell niche, plasticity, and β-cell heterogeneity; findings with importance for pancreatic development and regeneration in diabetes.",
+      "topics": [
+        "Ablation"
+      ],
+      "retrieved_at": "2026-12-17T05:38:42+00:00",
+      "first_seen": "2026-12-17",
+      "score": 3,
+      "design": "Clinical study / unclear",
+      "sample_size": "",
+      "population": "",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 2,
+      "phd_relevance": "与介入/局部治疗相关，但与博士课题联系有限。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
+    {
+      "id": "43199208",
+      "pmid": "43199208",
+      "doi": "10.3760/cma.j.cn112138-20260731-00448",
+      "date": "2026-12-01",
+      "title": "[Management standards and quality control index for the clinical application of ablation techniques in the treatment of liver cancer (2026 edition)].",
+      "authors": "",
+      "journal": "Zhonghua nei ke za zhi",
+      "abstract": "Ablation technique is currently one of the important treatment methods for liver cancer. The key to ensuring its efficacy is high-quality ablation performance and management. Therefore, to further promote the quality control work of ablation techniques for liver cancer, the National Center for Healthcare Quality Management in Comprehensive Interventional Radiology, combined with evidence-based medicine, expert consensus, and the Chinese context, drafted and formulated the \"Management standards and quality control index for the clinical application of ablation techniques in the treatment of liver cancer (2026 edition)\", so as to promote standardized application of ablation techniques in clinical practice and improve the overall efficacy in patients with liver cancer.",
+      "topics": [
+        "Ablation"
+      ],
+      "retrieved_at": "2026-12-17T05:38:42+00:00",
+      "first_seen": "2026-12-17",
+      "score": 3,
+      "design": "Clinical study / unclear",
+      "sample_size": "",
+      "population": "Therefore, to further promote the quality control work of ablation techniques for liver cancer, the National Center for Healthcare Quality Management in Comprehensive Interventional Radiology, combined with evidence-based medicine, expert consensus, and the Chinese context, drafted and formulated the \"Management standards and quality control index for the clinical application of ablation techniques in the treatment of liver cancer (2026 edition)\", so as to promote standardized application of ablation techniques in clinical practice and improve the overall efficacy in patients with liver cancer.",
+      "intervention": "",
+      "comparator": "",
+      "primary_endpoint": "",
+      "pfs": "",
+      "os": "",
+      "safety": "",
+      "summary_cn": "已完成 PubMed 摘要级结构化提取；关键数字请回查原文。",
+      "key_results": "",
+      "limitations": "结构化字段主要来自 PubMed 标题/摘要；摘要未报告的字段保持为空。",
+      "clinical_relevance": "适合文献筛选和 Evidence Table；临床决策或论文引用前应核对原文。",
+      "phd_relevance_score": 2,
+      "phd_relevance": "与介入/局部治疗相关，但与博士课题联系有限。",
+      "extraction_method": "abstract-rule-v2",
+      "evidence_scope": "PubMed title/abstract"
+    },
     {
       "id": "43194918",
       "pmid": "43194918",
@@ -19,7 +152,7 @@
         "HCC systemic + local",
         "TACE"
       ],
-      "retrieved_at": "2026-12-16T11:40:10+00:00",
+      "retrieved_at": "2026-12-17T05:38:40+00:00",
       "first_seen": "2026-12-16",
       "score": 5,
       "design": "Randomized controlled trial",
@@ -52,7 +185,7 @@
       "topics": [
         "TACE"
       ],
-      "retrieved_at": "2026-12-16T11:40:10+00:00",
+      "retrieved_at": "2026-12-17T05:38:40+00:00",
       "first_seen": "2026-12-16",
       "score": 4,
       "design": "Prospective study",
@@ -85,7 +218,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-16T11:40:12+00:00",
+      "retrieved_at": "2026-12-17T05:38:42+00:00",
       "first_seen": "2026-12-16",
       "score": 4,
       "design": "Retrospective study",
@@ -118,7 +251,7 @@
       "topics": [
         "TACE"
       ],
-      "retrieved_at": "2026-12-16T11:40:10+00:00",
+      "retrieved_at": "2026-12-17T05:38:40+00:00",
       "first_seen": "2026-12-16",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -151,7 +284,7 @@
       "topics": [
         "TACE"
       ],
-      "retrieved_at": "2026-12-16T11:40:10+00:00",
+      "retrieved_at": "2026-12-17T05:38:40+00:00",
       "first_seen": "2026-12-16",
       "score": 3,
       "design": "Clinical study / unclear",
@@ -287,7 +420,7 @@
         "HCC systemic + local",
         "TACE"
       ],
-      "retrieved_at": "2026-12-16T11:40:10+00:00",
+      "retrieved_at": "2026-12-17T05:38:40+00:00",
       "first_seen": "2026-12-15",
       "score": 4,
       "design": "Prospective study",
@@ -320,7 +453,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-16T11:40:12+00:00",
+      "retrieved_at": "2026-12-17T05:38:42+00:00",
       "first_seen": "2026-12-15",
       "score": 4,
       "design": "Systematic review",
@@ -387,7 +520,7 @@
         "Ablation",
         "HCC systemic + local"
       ],
-      "retrieved_at": "2026-12-16T11:40:12+00:00",
+      "retrieved_at": "2026-12-17T05:38:42+00:00",
       "first_seen": "2026-12-15",
       "score": 3,
       "design": "Cohort study",
@@ -420,7 +553,7 @@
       "topics": [
         "TACE"
       ],
-      "retrieved_at": "2026-12-16T11:40:10+00:00",
+      "retrieved_at": "2026-12-17T05:38:40+00:00",
       "first_seen": "2026-12-15",
       "score": 3,
       "design": "Prospective study",
@@ -520,7 +653,7 @@
       "topics": [
         "Ablation"
       ],
-      "retrieved_at": "2026-12-16T11:40:12+00:00",
+      "retrieved_at": "2026-12-17T05:38:42+00:00",
       "first_seen": "2026-12-15",
       "score": 3,
       "design": "Clinical study / unclear",
